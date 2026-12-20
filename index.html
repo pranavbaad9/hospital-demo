@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title id="page-title">Karvir Care Multi-Specialty Clinic | Rajarampuri, Kolhapur</title>
+  <meta name="description" content="Trusted healthcare, specialist consultation, diagnostic blood tests, and online WhatsApp appointment booking in Kolhapur, Maharashtra." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+
+  <!-- Top Utility Bar -->
+  <div class="top-strip">
+    <div class="container top-strip-inner">
+      <div class="top-strip-left">
+        <span class="status-pill">
+          <span class="status-dot" aria-hidden="true"></span>
+          <span id="top-status-text">Open Today • Morning OPD 10 AM – 2 PM</span>
+        </span>
+        <span class="top-meta-item" id="top-address-short">Rajarampuri 6th Lane, Kolhapur</span>
+        <a class="top-meta-item" id="top-phone-link" href="tel:+919800000000">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          <span id="top-phone-display">+91 98000 00000</span>
+        </a>
+      </div>
+      <div class="top-strip-right">
+        <button type="button" class="customizer-top-btn" id="customizer-toggle" aria-expanded="false">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>
+          <span>Personalize Demo</span>
+        </button>
+        <div class="lang-toggle" role="group" aria-label="Language switch">
+          <button type="button" class="lang-btn active" data-lang="en">EN</button>
+          <button type="button" class="lang-btn" data-lang="mr">मराठी</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Sticky Header -->
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="#top" class="brand">
+        <div class="brand-mark" aria-hidden="true">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round">
+            <path d="M12 4v16M4 12h16"/>
+            <circle cx="12" cy="12" r="9" stroke-opacity="0.35" stroke-width="1.5"/>
+          </svg>
+        </div>
+        <div class="brand-text">
+          <div class="brand-name" id="brand-name">Karvir Care Clinic</div>
+          <div class="brand-sub" id="brand-sub">Multi-Specialty Care • Kolhapur</div>
+        </div>
+      </a>
+
+      <nav class="nav-links" id="nav-links" aria-label="Primary Navigation">
+        <a href="#services" id="nav-services">Treatments</a>
+        <a href="#directory" id="nav-directory">Fees</a>
+        <a href="#doctors" id="nav-doctors">Doctors</a>
+        <a href="#reviews" id="nav-reviews">Reviews</a>
+        <a href="#contact" id="nav-contact">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="#contact" class="btn btn-outline btn-sm" id="nav-call-btn">Call Now</a>
+        <button type="button" class="btn btn-primary btn-sm" id="nav-book-btn">Book Appointment</button>
+        <button type="button" class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Toggle Menu" aria-expanded="false">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12h18M3 6h18M3 18h18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <main id="top">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="rating-badge">
+            <span class="stars" aria-hidden="true">★★★★★</span>
+            <span id="hero-badge-text">4.9 Google Rating • Trusted in Kolhapur</span>
+          </div>
+          <h1 id="hero-title">Complete Family Healthcare &amp; Specialist Care in <span class="accent-text">Rajarampuri, Kolhapur</span></h1>
+          <p class="hero-desc" id="hero-desc">Evidence-based medical consultations, preventive screenings, and same-day digital care summaries — designed for clear communication and minimal waiting time.</p>
+
+          <div class="hero-cta-row">
+            <button type="button" class="btn btn-primary" id="hero-book-btn">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>
+              <span id="hero-book-label">Book Appointment</span>
+            </button>
+            <a href="#contact" class="btn btn-whatsapp" id="hero-wa-btn" target="_blank" rel="noopener">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+              <span id="hero-wa-label">WhatsApp Enquiry</span>
+            </a>
+          </div>
+
+          <div class="hero-highlights" id="hero-highlights">
+            <span class="highlight-chip">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+              <span>Priority Slot Booking</span>
+            </span>
+            <span class="highlight-chip">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+              <span>Marathi &amp; English Guidance</span>
+            </span>
+            <span class="highlight-chip">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+              <span>In-Clinic Pharmacy &amp; ECG</span>
+            </span>
+          </div>
+        </div>
+
+        <div class="hero-media-wrap">
+          <div class="hero-photo-frame">
+            <img id="hero-img" src="./assets/clinic-hero.jpg" alt="Doctor consulting warmly with a patient inside clean modern Kolhapur clinic" />
+          </div>
+          <div class="hero-float-card">
+            <div>
+              <div class="float-title" id="float-title">Today's OPD Slots Available</div>
+              <div class="float-sub" id="float-sub">Morning 10:00 AM – 2:00 PM • Evening 5:30 PM – 9:00 PM</div>
+            </div>
+            <span class="float-pill" id="float-pill">Direct Walk-in / Book</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Trust Metrics Strip -->
+    <section class="metrics-section" aria-label="Key Highlights">
+      <div class="container metrics-grid" id="metrics-grid"></div>
+    </section>
+
+    <!-- Core Services / Departments -->
+    <section class="section" id="services">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow" id="services-eyebrow">Clinical Specialties</span>
+            <h2 class="section-title" id="services-title">Treatments &amp; Facilities Under One Roof</h2>
+            <p class="section-subtitle" id="services-subtitle">Clear diagnosis, patient education, and structured follow-ups without running across multiple centers.</p>
+          </div>
+          <button type="button" class="btn btn-outline btn-sm" id="services-cta-btn">Check Slot Availability →</button>
+        </div>
+        <div class="cards-3" id="services-grid"></div>
+      </div>
+    </section>
+
+    <!-- Interactive Fees / Lab Tests / Cashless Facilities Directory -->
+    <section class="section section-alt" id="directory">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow" id="dir-eyebrow">Transparent Care Guide</span>
+            <h2 class="section-title" id="dir-title">Consultation Charges, Health Packages &amp; Tests</h2>
+            <p class="section-subtitle" id="dir-subtitle">Search any service or preventive checkup below and enquire directly via WhatsApp. <em>(Sample tariff rates shown as preview — customizable per practice.)</em></p>
+          </div>
+        </div>
+
+        <div class="directory-box">
+          <div class="directory-controls">
+            <div class="search-input-wrap">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+              <input type="search" id="dir-search" class="search-input" placeholder="Search CBC, Thyroid, Fever, Consultation..." aria-label="Search tests or services" />
+            </div>
+            <div class="filter-pills" id="dir-filters" role="group" aria-label="Filter items"></div>
+          </div>
+
+          <div class="rate-grid" id="rate-grid"></div>
+
+          <div class="banner-call">
+            <div>
+              <h4 id="banner-title">Home Blood Sample Collection &amp; WhatsApp Reports Available</h4>
+              <p id="banner-desc">Morning home visits across Rajarampuri, Shahupuri, Tarabai Park &amp; Nagala Park from 7:00 AM onwards.</p>
+            </div>
+            <button type="button" class="btn btn-whatsapp btn-sm" id="banner-btn">Request Home Visit</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Lead Doctor & Care Team -->
+    <section class="section" id="doctors">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow" id="doc-eyebrow">Specialist Leadership</span>
+            <h2 class="section-title" id="doc-section-title">Meet Your Consulting Doctor</h2>
+            <p class="section-subtitle" id="doc-section-sub">Verify doctor qualifications, registration credentials, and exact OPD availability before visiting.</p>
+          </div>
+        </div>
+
+        <div class="doctor-showcase">
+          <div class="doctor-photo">
+            <img src="./assets/doctor-portrait.jpg" alt="Senior Specialist Doctor Portrait" style="object-position: center top;" />
+          </div>
+          <div>
+            <span class="doc-badge" id="doc-badge">Senior Consultant • 12+ Years Experience</span>
+            <h3 class="doc-name" id="doc-name">Dr. Siddharth Kulkarni</h3>
+            <div class="doc-qual" id="doc-qual">MBBS, MD (General Medicine &amp; Diabetology) • MMC Reg. Sample</div>
+            <p class="doc-bio" id="doc-bio">Dedicated to unhurried patient consultations in Kolhapur, clear explanation of medical reports in Marathi or English, and evidence-based preventive treatment plans tailored to each family.</p>
+
+            <div class="doc-facts" id="doc-facts"></div>
+
+            <div class="hero-cta-row" style="margin-bottom:0;">
+              <button type="button" class="btn btn-primary" id="doc-book-btn">Book Consultation</button>
+              <a href="#contact" class="btn btn-outline" id="doc-timings-btn">View Clinic Address</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Patient Reviews -->
+    <section class="section section-alt" id="reviews">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow" id="rev-eyebrow">Patient Feedback</span>
+            <h2 class="section-title" id="rev-title">Why Families Across Kolhapur Recommend Us</h2>
+          </div>
+        </div>
+        <div class="cards-3" id="reviews-grid"></div>
+      </div>
+    </section>
+
+    <!-- Direct Appointment Booking & Kolhapur Map/Timings -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow" id="contact-eyebrow">Visit or Enquire Online</span>
+            <h2 class="section-title" id="contact-title">Book Appointment &amp; Clinic Location</h2>
+            <p class="section-subtitle" id="contact-subtitle">Submit your preferred slot below — no account or third-party app login required.</p>
+          </div>
+        </div>
+
+        <div class="contact-grid">
+          <div class="panel-card">
+            <h3 style="margin-top:0;" id="form-heading">Quick Appointment / Enquiry Request</h3>
+            <form id="booking-form">
+              <div class="form-row-2">
+                <div class="form-group">
+                  <label for="f-name" id="lbl-name">Patient Name *</label>
+                  <input type="text" id="f-name" class="form-control" placeholder="e.g. Rajesh Patil" required />
+                </div>
+                <div class="form-group">
+                  <label for="f-phone" id="lbl-phone">Mobile / WhatsApp Number *</label>
+                  <input type="tel" id="f-phone" class="form-control" placeholder="e.g. 98230 XXXXX" minlength="8" maxlength="16" required />
+                </div>
+              </div>
+
+              <div class="form-row-2">
+                <div class="form-group">
+                  <label for="f-service" id="lbl-service">Consultation / Test Type</label>
+                  <select id="f-service" class="form-control"></select>
+                </div>
+                <div class="form-group">
+                  <label for="f-slot" id="lbl-slot">Preferred Timing</label>
+                  <select id="f-slot" class="form-control">
+                    <option value="Morning (10:00 AM - 1:30 PM)">Morning (10:00 AM – 1:30 PM)</option>
+                    <option value="Afternoon (2:00 PM - 5:00 PM)">Afternoon (2:00 PM – 5:00 PM)</option>
+                    <option value="Evening (5:30 PM - 8:30 PM)">Evening (5:30 PM – 8:30 PM)</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="f-notes" id="lbl-notes">Symptoms / Home Visit Address (Optional)</label>
+                <textarea id="f-notes" rows="2" class="form-control" placeholder="Mention brief concern, age, or Kolhapur address if requesting home collection"></textarea>
+              </div>
+
+              <div class="hero-cta-row" style="margin-bottom:0;">
+                <button type="submit" class="btn btn-primary" style="flex:1;" id="submit-booking-btn">Confirm Request</button>
+                <a href="#" id="direct-wa-form-btn" class="btn btn-whatsapp" target="_blank" rel="noopener">Chat on WhatsApp</a>
+              </div>
+            </form>
+
+            <div class="booking-success" id="booking-success" role="status">
+              <strong style="color:#065f46; display:block; margin-bottom:4px;" id="success-title">✓ Request Recorded (Ref: <span id="ref-id">#KOP-4021</span>)</strong>
+              <div style="font-size:0.88rem; color:#065f46; margin-bottom:10px;" id="success-msg">Your details are ready. Send them directly to the clinic desk on WhatsApp for instant slot confirmation.</div>
+              <a href="#" id="success-wa-link" class="btn btn-whatsapp btn-sm" target="_blank" rel="noopener">Send Booking on WhatsApp →</a>
+            </div>
+          </div>
+
+          <div class="panel-card">
+            <h3 style="margin-top:0;" id="loc-heading">Clinic Address &amp; Hours</h3>
+            <p style="color:var(--text-muted); margin-top:4px; font-size:0.93rem;" id="loc-address">
+              2nd Floor, Sai Trade Chambers, 6th Lane (Near Shriram Vidyalaya), Rajarampuri, Kolhapur, Maharashtra 416008
+            </p>
+
+            <table class="timings-table" id="timings-table"></table>
+
+            <div class="map-box">
+              <div style="font-weight:800; color:var(--primary-dark); font-size:0.93rem;" id="map-title">Directions &amp; Interactive Map — Kolhapur</div>
+              <div class="gmap-embed-wrap">
+                <iframe
+                  id="gmap-iframe"
+                  class="gmap-iframe"
+                  title="Clinic Location Map in Kolhapur"
+                  loading="lazy"
+                  referrerpolicy="no-referrer-when-downgrade"
+                  allowfullscreen
+                  src="https://maps.google.com/maps?q=Rajarampuri%2C%20Kolhapur%2C%20Maharashtra&t=m&z=15&ie=UTF8&iwloc=&output=embed">
+                </iframe>
+                <div class="gmap-pin-card" id="gmap-pin-card">
+                  <button type="button" class="gmap-card-close" id="gmap-card-close" aria-label="Close map info card">✕</button>
+                  <div class="gmap-card-title" id="gmap-card-title">Karvir Care Clinic</div>
+                  <div class="gmap-card-sub" id="gmap-card-sub">Trusted Medical Care • Rajarampuri, Kolhapur</div>
+                  <a id="gmap-card-dir" class="gmap-card-dir" href="https://www.google.com/maps/dir/?api=1&destination=Rajarampuri+Kolhapur+Maharashtra" target="_blank" rel="noopener">Directions</a>
+                </div>
+              </div>
+              <div style="font-size:0.84rem; color:var(--text-muted);" id="map-landmark">2 mins from Janata Bazar Chowk • Two-wheeler &amp; four-wheeler street parking • Ground lift available.</div>
+              <div class="hero-cta-row" style="margin:2px 0 0;">
+                <a id="maps-open-link" href="https://www.google.com/maps/search/?api=1&query=Rajarampuri+Kolhapur+Maharashtra" target="_blank" rel="noopener" class="btn btn-outline btn-sm">Open in Google Maps ↗</a>
+                <a id="loc-call-link" href="tel:+919800000000" class="btn btn-primary btn-sm">Call Reception</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="section section-alt" id="faq">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">Patient Information</span>
+            <h2 class="section-title" id="faq-title">Frequently Asked Questions</h2>
+          </div>
+        </div>
+        <div class="faq-list" id="faq-list"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h4 id="footer-brand">Karvir Care Multi-Specialty Clinic</h4>
+          <p id="footer-desc" style="margin:0; max-width:360px;">Dedicated patient-friendly healthcare website template built for medical practices, diagnostic labs, and nursing homes across Kolhapur.</p>
+        </div>
+        <div>
+          <h4>Quick Links</h4>
+          <div style="display:grid; gap:6px;">
+            <a href="#services">Services &amp; Facilities</a>
+            <a href="#directory">Packages &amp; Tests</a>
+            <a href="#doctors">Doctor Credentials</a>
+            <a href="#contact">Book Appointment</a>
+          </div>
+        </div>
+        <div>
+          <h4>Contact Desk</h4>
+          <div id="footer-address" style="margin-bottom:6px;">Rajarampuri, Kolhapur 416008</div>
+          <div id="footer-phone">Phone: +91 98000 00000 (Sample)</div>
+          <div id="footer-email">Email: care@karvircare-demo.in</div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span id="footer-copy">© 2026 Karvir Care Healthcare Demo • Kolhapur, Maharashtra</span>
+        <span>Patient-First Medical Website Architecture</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Mobile Sticky Bar -->
+  <div class="mobile-sticky-bar" aria-label="Quick Mobile Actions">
+    <a href="tel:+919800000000" id="mob-call-btn" class="btn btn-outline">Call Now</a>
+    <a href="#" id="mob-wa-btn" class="btn btn-whatsapp" target="_blank" rel="noopener">WhatsApp</a>
+    <button type="button" id="mob-book-btn" class="btn btn-primary">Book Slot</button>
+  </div>
+
+  <!-- Discreet Sales Demo Customizer Drawer (auto-hidden when ?client=1 is in URL) -->
+  <div class="customizer-drawer" id="customizer-drawer" role="dialog" aria-label="Sales Demo Customizer">
+    <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:10px;">
+      <strong style="font-size:0.92rem; color:var(--primary-dark);">Customize Demo Before Sharing</strong>
+      <button type="button" id="customizer-close" style="border:none; background:none; font-size:1.1rem; cursor:pointer;" aria-label="Close">✕</button>
+    </div>
+
+    <div style="font-size:0.76rem; font-weight:700; color:var(--text-subtle); margin-bottom:6px; text-transform:uppercase;">1. Select Healthcare Category</div>
+    <div class="preset-tabs" id="preset-tabs">
+      <button type="button" class="preset-tab active" data-preset="clinic">Small Clinic</button>
+      <button type="button" class="preset-tab" data-preset="doctor">Individual Doctor</button>
+      <button type="button" class="preset-tab" data-preset="lab">Pathology Lab</button>
+      <button type="button" class="preset-tab" data-preset="nursing">Nursing Home</button>
+    </div>
+
+    <div class="form-group">
+      <label for="c-name">Prospect Business Name</label>
+      <input type="text" id="c-name" class="form-control" placeholder="e.g. Disha Diagnostic Centre" />
+    </div>
+    <div class="form-row-2">
+      <div class="form-group">
+        <label for="c-area">Kolhapur Area</label>
+        <input type="text" id="c-area" class="form-control" placeholder="e.g. Laxmipuri" />
+      </div>
+      <div class="form-group">
+        <label for="c-phone">Phone / WhatsApp</label>
+        <input type="text" id="c-phone" class="form-control" placeholder="e.g. 9800000000" />
+      </div>
+    </div>
+    <div class="form-group">
+      <label for="c-doctor">Doctor / Owner Name</label>
+      <input type="text" id="c-doctor" class="form-control" placeholder="e.g. Dr. Pallavi Patil" />
+    </div>
+
+    <div style="display:flex; gap:8px;">
+      <button type="button" class="btn btn-primary btn-sm" id="c-apply" style="flex:1;">Apply Preview</button>
+      <button type="button" class="btn btn-whatsapp btn-sm" id="c-copy-link" style="flex:1;">Copy Client Link</button>
+    </div>
+    <div id="copy-feedback" style="font-size:0.78rem; color:#0f766e; font-weight:600; margin-top:6px; min-height:16px;"></div>
+  </div>
+
+  <!-- Quick Appointment Modal -->
+  <div class="modal-backdrop" id="book-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-box">
+      <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:12px;">
+        <h3 style="margin:0; font-size:1.15rem;" id="modal-title">Book Clinic Slot</h3>
+        <button type="button" id="modal-close" style="border:none; background:none; font-size:1.25rem; cursor:pointer;" aria-label="Close modal">✕</button>
+      </div>
+      <p style="margin:0 0 14px; font-size:0.88rem; color:var(--text-muted);" id="modal-sub">Select your preferred service &amp; time. Confirmation can be shared immediately via WhatsApp.</p>
+      <form id="modal-form">
+        <div class="form-group">
+          <label for="m-name">Patient Name *</label>
+          <input type="text" id="m-name" class="form-control" placeholder="Full Name" required />
+        </div>
+        <div class="form-group">
+          <label for="m-phone">Phone / WhatsApp Number *</label>
+          <input type="tel" id="m-phone" class="form-control" placeholder="10-digit mobile" minlength="8" maxlength="16" required />
+        </div>
+        <div class="form-group">
+          <label for="m-service">Service / Package</label>
+          <select id="m-service" class="form-control"></select>
+        </div>
+        <div class="form-group">
+          <label for="m-slot">Preferred Slot</label>
+          <select id="m-slot" class="form-control">
+            <option value="Today Morning">Today / Tomorrow Morning (10 AM – 2 PM)</option>
+            <option value="Today Evening">Today / Tomorrow Evening (5:30 PM – 9 PM)</option>
+          </select>
+        </div>
+        <button type="submit" class="btn btn-primary" style="width:100%;">Generate Instant Booking Confirmation</button>
+      </form>
+      <div class="booking-success" id="modal-success">
+        <strong style="color:#065f46; display:block; margin-bottom:4px;">✓ Slot Reserved (<span id="m-ref">#KOP-108</span>)</strong>
+        <div style="font-size:0.86rem; color:#065f46; margin-bottom:10px;" id="m-summary"></div>
+        <a href="#" id="m-wa-send" class="btn btn-whatsapp btn-sm" target="_blank" rel="noopener">Confirm on WhatsApp →</a>
+      </div>
+    </div>
+  </div>
+
+  <script src="./app.js"></script>
+</body>
+</html>
